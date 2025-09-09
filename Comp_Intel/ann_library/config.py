@@ -1,0 +1,21 @@
+import os
+
+DATASET_DIR = 'dataset'
+DATASET_FILENAME = 'house-votes-84.data'
+
+RESULTS_DIR = 'results'
+ANN_LIBRARY_RESULTS_DIR = os.path.join(RESULTS_DIR, 'ann_library')
+
+HIDDEN_SIZE = 10
+INPUT_SIZE = 16
+OUTPUT_SIZE = 1
+RANDOM_STATE = 42
+TEST_SIZE = 0.2
+
+MAX_ITER = 5000
+LEARNING_RATE_INIT = 0.1
+SOLVER = 'sgd'
+ACTIVATION = 'logistic'
+BATCH_SIZE = 8
+
+FIGURE_SIZE = (10, 6)

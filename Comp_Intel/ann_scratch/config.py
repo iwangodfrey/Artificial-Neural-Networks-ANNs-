@@ -1,0 +1,16 @@
+INPUT_SIZE = 16
+HIDDEN_SIZES = [10, 20, 30]  
+OUTPUT_SIZE = 1
+LEARNING_RATE = 0.1  
+
+EPOCHS = 5000
+BATCH_SIZE = 8
+RANDOM_STATE = 42
+TEST_SIZE = 0.2
+
+DATASET_DIR = 'data'
+DATASET_FILENAME = 'house-votes-84.data'
+RESULTS_DIR = 'results'
+ANN_RESULTS_DIR = 'results/ann_scratch'
+
+FIGURE_SIZE = (10, 6)
